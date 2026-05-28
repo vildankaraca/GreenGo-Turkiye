@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenGo Project | Turkiye Team Dissemination</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #2b2d42;
+            background-color: #f4f7f5;
+        }
+        .text-gradient {
+            background: linear-gradient(45deg, #1b4332, #40916c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(27, 67, 50, 0.75), rgba(45, 106, 79, 0.6)), 
+                        url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 140px 0 100px 0;
+            border-radius: 0 0 40px 40px;
+        }
+        .custom-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            cursor: pointer;
+        }
+        .custom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(45, 106, 79, 0.1);
+        }
+        .badge-green {
+            background-color: #d8f3dc;
+            color: #1b4332;
+            font-weight: 600;
+        }
+        .team-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border: 4px solid #d8f3dc;
+            padding: 3px;
+        }
+        .bg-green-dark {
+            background-color: #1b4332;
+        }
+        /* Galeri Resimleri İçin Şık Stil */
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.2s ease;
+        }
+        .gallery-img:hover {
+            transform: scale(1.03);
+        }
+        footer {
+            border-radius: 40px 40px 0 0;
+        }
+        /* Slider Butonları İçin Hover Efekti */
+        .opacity-100-hover:hover {
+            opacity: 1 !important;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-gradient" href="#"><i class="bi bi-tree-fill me-2 text-success"></i>GreenGo Turkiye</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-3 text-success"></i>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3 fw-medium">
+                    <li class="nav-item"><a class="nav-link text-dark" href="#about">About Project</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#diary">Daily Diary</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#team">Our Team</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container px-4">
+            <span class="badge bg-light text-success mb-3 px-3 py-2 rounded-pill shadow-sm fw-bold">Erasmus+ Youth Exchange</span>
+            <h1 class="display-3 fw-bold mb-3">Project GreenGo</h1>
+            <p class="lead fs-4 max-w-2xl mx-auto mb-4 text-light opacity-90">Spreading climate awareness and pro-ecological thinking for future generations.</p>
+            <div class="d-flex justify-content-center gap-3 fs-6">
+                <span class="badge bg-white bg-opacity-25 py-2 px-3 rounded-pill text-white"><i class="bi bi-geo-alt-fill me-1"></i>Marianka, Slovakia</span>
+                <span class="badge bg-white bg-opacity-25 py-2 px-3 rounded-pill text-white"><i class="bi bi-calendar-event-fill me-1"></i>18-23 May 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="container my-5 py-4">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="text-success fw-bold text-uppercase tracking-wider">Project Overview</span>
+                <h2 class="fw-bold mt-2 mb-4 text-gradient display-5">What is GreenGo?</h2>
+                <p class="text-muted leading-relaxed">Climate protection is a highly relevant issue affecting people's quality of life. This project responds to societal needs and explores actions taken by the EU, countries, organizations, and individuals. Led by young people, it promotes climate awareness, pro-ecological thinking, and the role of individuals in ensuring sustainability.</p>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 d-flex align-items-start gap-2">
+                        <i class="bi bi-check-circle-fill text-success fs-5"></i>
+                        <div><strong>8+1 Participants</strong><p class="text-muted small">Representing Turkiye passionately</p></div>
+                    </div>
+                    <div class="col-md-6 d-flex align-items-start gap-2">
+                        <i class="bi bi-check-circle-fill text-success fs-5"></i>
+                        <div><strong>4 Countries</strong><p class="text-muted small">Slovakia, Hungary, Turkiye, Romania</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=800" class="img-fluid rounded-4 shadow-sm" alt="Nature Sustainability">
+            </div>
+        </div>
+    </section>
+
+    <section id="diary" class="bg-white py-5 shadow-sm" style="border-radius: 40px;">
+        <div class="container my-4">
+            <div class="text-center mb-5">
+                <span class="text-success fw-bold text-uppercase">Our Journey</span>
+                <h2 class="fw-bold text-gradient display-5">Daily Activities Diary</h2>
+                <p class="text-muted">Detailed schedule tracking based on the official GreenGo project programme. Click on any day to open the photo gallery.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 custom-card bg-light" data-bs-toggle="modal" data-bs-target="#day1Modal">
+                        <img src="img/dayone1.jpeg" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Day 1">
+                        <div class="card-body p-4">
+                            <span class="badge badge-green mb-2 px-2.5 py-1 rounded">Day 1</span>
+                            <h4 class="fw-bold mt-2">Arrival & Welcoming</h4>
+                            <p class="text-muted small mb-0"><strong>Activities:</strong> Name Games, Mission Impossible, Erasmus in a Nutshell, Resources & I.</p>
+                            <p class="text-muted small mt-2"><strong>Evening:</strong> Culture Evening I - Getting to know the traditions, food, and dances of partner countries.</p>
+                            <p class="text-success small fw-bold mt-2 mb-0"><i class="bi bi-images me-1"></i> See Photos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 custom-card bg-light" data-bs-toggle="modal" data-bs-target="#day2Modal">
+                        <img src="img/daytwo1.png" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Day 2">
+                        <div class="card-body p-4">
+                            <span class="badge badge-green mb-2 px-2.5 py-1 rounded">Day 2</span>
+                            <h4 class="fw-bold mt-2">Green Thinking & Culture</h4>
+                            <p class="text-muted small mb-0"><strong>Activities:</strong> Green Thinking in My Country, Egg-spectation, Our ECO-village, Green Real Estate.</p>
+                            <p class="text-muted small mt-2"><strong>Evening:</strong> Culture Evening II - Broadening intercultural tolerance and celebrating diversity through presentation nights.</p>
+                            <p class="text-success small fw-bold mt-2 mb-0"><i class="bi bi-images me-1"></i> See Photos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 custom-card bg-light" data-bs-toggle="modal" data-bs-target="#day3Modal">
+                        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&q=80&w=600" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Day 3">
+                        <div class="card-body p-4">
+                            <span class="badge badge-green mb-2 px-2.5 py-1 rounded">Day 3</span>
+                            <h4 class="fw-bold mt-2">Green Deal & Trust</h4>
+                            <p class="text-muted small mb-0"><strong>Activities:</strong> Green Deal Sessions, Learn-Act-Inspire workshops, ECO-ad creations, Blind Trust exercises.</p>
+                            <p class="text-muted small mt-2"><strong>Evening:</strong> Walkie & Talkie - A reflective outdoor evening session dedicated to building solid communication loops.</p>
+                            <p class="text-success small fw-bold mt-2 mb-0"><i class="bi bi-images me-1"></i> See Photos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 custom-card bg-light" data-bs-toggle="modal" data-bs-target="#day4Modal">
+                        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&q=80&w=600" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Day 4">
+                        <div class="card-body p-4">
+                            <span class="badge badge-green mb-2 px-2.5 py-1 rounded">Day 4</span>
+                            <h4 class="fw-bold mt-2">Reflections & Free Time</h4>
+                            <p class="text-muted small mb-0"><strong>Activities:</strong> A dedicated day featuring extensive "Free Time" slots allowing self-paced discovery, meditation, and hiking.</p>
+                            <p class="text-muted small mt-2">Participants explored the sacred sights around Marianka and processed the key competences built in previous days.</p>
+                            <p class="text-success small fw-bold mt-2 mb-0"><i class="bi bi-images me-1"></i> See Photos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 custom-card bg-light" data-bs-toggle="modal" data-bs-target="#day5Modal">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=600" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Day 5">
+                        <div class="card-body p-4">
+                            <span class="badge badge-green mb-2 px-2.5 py-1 rounded">Day 5</span>
+                            <h4 class="fw-bold mt-2">Upcycling & Trash Factor</h4>
+                            <p class="text-muted small mb-0"><strong>Activities:</strong> Theatre of Opressed, Upcycling Fashion Show, Green Hunting, TRASH Factor simulations.</p>
+                            <p class="text-muted small mt-2"><strong>Evening:</strong> BBQ Party - An eco-friendly social dinner connecting the local environment with shared goals.</p>
+                            <p class="text-success small fw-bold mt-2 mb-0"><i class="bi bi-images me-1"></i> See Photos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 custom-card bg-light" data-bs-toggle="modal" data-bs-target="#day6Modal">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=600" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Day 6">
+                        <div class="card-body p-4">
+                            <span class="badge badge-green mb-2 px-2.5 py-1 rounded">Day 6</span>
+                            <h4 class="fw-bold mt-2">Dissemination & Closing</h4>
+                            <p class="text-muted small mb-0"><strong>Activities:</strong> Dear Future ME letter crafting, Dissemination strategic planning, Youthpass Ceremony.</p>
+                            <p class="text-muted small mt-2"><strong>Evening:</strong> ŽÚRKA - The final celebration party honoring the international bonds and project impacts made.</p>
+                            <p class="text-success small fw-bold mt-2 mb-0"><i class="bi bi-images me-1"></i> See Photos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="container my-5 py-5">
+        <div class="text-center mb-5">
+            <span class="text-success fw-bold text-uppercase">The Representatives</span>
+            <h2 class="fw-bold text-gradient display-5">Meet the Turkiye Team</h2>
+            <p class="text-muted">The enthusiastic team of 8 participants and 1 group leader representing Turkiye.</p>
+        </div>
+
+        <div class="row justify-content-center g-4 text-center">
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/vildan.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Vildan Karaca">
+                    <h5 class="fw-bold mb-1">Vildan Karaca</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/canan.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Canan Toy">
+                    <h5 class="fw-bold mb-1">Canan Toy</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/irem.png" class="rounded-circle team-img mb-3 shadow-sm" alt="İrem Yalınalp">
+                    <h5 class="fw-bold mb-1">İrem Yalınalp</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/furkanb.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Furkan Bahat">
+                    <h5 class="fw-bold mb-1">Furkan Bahat</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/furkand.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Furkan Durmaz">
+                    <h5 class="fw-bold mb-1">Furkan Durmaz</h5>
+                    <p class="text-primary small fw-bold"><i class="bi bi-star-fill me-1"></i>Group Leader</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/cenk.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Cenk Sarı">
+                    <h5 class="fw-bold mb-1">Cenk Sarı</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/firdevs.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Firdevs Aydın">
+                    <h5 class="fw-bold mb-1">Firdevs Aydın</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/esra.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Esranur Şimşek">
+                    <h5 class="fw-bold mb-1">Esranur Şimşek</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="p-3">
+                    <img src="img/alperen.png" class="rounded-circle team-img mb-3 shadow-sm" alt="Alperen Çebi">
+                    <h5 class="fw-bold mb-1">Alperen Çebi</h5>
+                    <p class="text-success small fw-medium">Participant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHOTO GALLERIES (POPUP MODALS) -->
+    <!-- Day 1 Popup (8 Photos: dayone2 to dayone9) -->
+    <div class="modal fade" id="day1Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-success"><i class="bi bi-camera-fill me-2"></i>Day 1 - Memories</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-6"><img src="img/dayone2.jpeg" class="gallery-img" alt="Day 1 Image 2"></div>
+                        <div class="col-md-4 col-6"><img src="img/dayone3.jpeg" class="gallery-img" alt="Day 1 Image 3"></div>
+                        <div class="col-md-4 col-6"><img src="img/dayone4.jpeg" class="gallery-img" alt="Day 1 Image 4"></div>
+                        <div class="col-md-4 col-6"><img src="img/dayone5.jpeg" class="gallery-img" alt="Day 1 Image 5"></div>
+                        <div class="col-md-4 col-6"><img src="img/dayone6.jpeg" class="gallery-img" alt="Day 1 Image 6"></div>
+                        <div class="col-md-4 col-6"><img src="img/dayone7.jpeg" class="gallery-img" alt="Day 1 Image 7"></div>
+                        <div class="col-md-4 col-6"><img src="img/dayone8.jpeg" class="gallery-img" alt="Day 1 Image 8"></div>
+                        <div class="col-md-4 col-6"><img src="img/dayone9.jpeg" class="gallery-img" alt="Day 1 Image 9"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Day 2 Popup (7 Photos: daytwo2 to daytwo8) -->
+    <div class="modal fade" id="day2Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-success"><i class="bi bi-camera-fill me-2"></i>Day 2 - Memories</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-6"><img src="img/daytwo2.jpeg" class="gallery-img" alt="Day 2 Image 2"></div>
+                        <div class="col-md-4 col-6"><img src="img/daytwo3.jpeg" class="gallery-img" alt="Day 2 Image 3"></div>
+                        <div class="col-md-4 col-6"><img src="img/daytwo4.jpeg" class="gallery-img" alt="Day 2 Image 4"></div>
+                        <div class="col-md-4 col-6"><img src="img/daytwo5.jpeg" class="gallery-img" alt="Day 2 Image 5"></div>
+                        <div class="col-md-4 col-6"><img src="img/daytwo6.jpeg" class="gallery-img" alt="Day 2 Image 6"></div>
+                        <div class="col-md-4 col-6"><img src="img/daytwo7.jpeg" class="gallery-img" alt="Day 2 Image 7"></div>
+                        <div class="col-md-4 col-6"><img src="img/daytwo8.jpeg" class="gallery-img" alt="Day 2 Image 8"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Day 3 Popup -->
+    <div class="modal fade" id="day3Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-success"><i class="bi bi-camera-fill me-2"></i>Day 3 - Memories</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 3 Image 1"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 3 Image 2"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 3 Image 3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Day 4 Popup -->
+    <div class="modal fade" id="day4Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-success"><i class="bi bi-camera-fill me-2"></i>Day 4 - Memories</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 4 Image 1"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 4 Image 2"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 4 Image 3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Day 5 Popup -->
+    <div class="modal fade" id="day5Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-success"><i class="bi bi-camera-fill me-2"></i>Day 5 - Memories</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 5 Image 1"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 5 Image 2"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1560616614-95b289a44344?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 5 Image 3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Day 6 Popup -->
+    <div class="modal fade" id="day6Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-success"><i class="bi bi-camera-fill me-2"></i>Day 6 - Memories</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 6 Image 1"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 6 Image 2"></div>
+                        <div class="col-md-4 col-6"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=400" class="gallery-img" alt="Day 6 Image 3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-green-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row align-items-center g-4 text-center text-md-start">
+                <div class="col-md-6">
+                    <h5 class="fw-bold text-white mb-3">GreenGo Dissemination Platform</h5>
+                    <p class="small text-white-50">Created by the Turkiye Team to spread the visual and educational outputs of the GreenGo Youth Exchange project in Marianka, Slovakia.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="bg-white text-dark d-inline-block p-3 rounded-3 text-start shadow-sm" style="max-width: 320px;">
+                        <p class="small mb-0 fw-bold" style="font-size: 11px; line-height: 1.3;">
+                            <i class="bi bi-star-fill text-primary"></i> Co-funded by the Erasmus+ Programme of the European Union
+                        </p>
+                        <p class="text-muted mb-0" style="font-size: 9px; line-height: 1.2; margin-top: 4px;">
+                            This project has been funded with support from the European Commission. This website reflects the views only of the authors.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 opacity-20">
+            <div class="text-center text-white-50 small">
+                &copy; 2026 GreenGo Turkiye. All rights reserved. Hosted via GitHub Pages.
+            </div>
+        </div>
+    </footer>
+
+    <!-- IMAGE LIGHTBOX SYSTEM (DİNAMİK SLIDER & KLAVYE DESTEKLİ) -->
+    <div class="modal fade" id="imageLightboxModal" tabindex="-1" aria-hidden="true" style="background: rgba(0,0,0,0.85); z-index: 1060;">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content bg-transparent border-0 position-relative">
+                
+                <!-- Kapatma Butonu -->
+                <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-2" data-bs-dismiss="modal" aria-label="Close" style="z-index: 1070;"></button>
+                
+                <div class="d-flex align-items-center justify-content-between px-md-4">
+                    <!-- Sol Ok Butonu -->
+                    <button class="btn btn-link text-white p-0 border-0 opacity-75 opacity-100-hover" id="lightboxPrevBtn" style="font-size: 3rem;">
+                        <i class="bi bi-chevron-left"></i>
+                    </button>
+
+                    <!-- Büyük Resim -->
+                    <img src="" id="lightboxSourceImage" class="img-fluid rounded-3 shadow mx-auto d-block" style="max-height: 80vh; max-width: 80%; object-fit: contain;">
+
+                    <!-- Sağ Ok Butonu -->
+                    <button class="btn btn-link text-white p-0 border-0 opacity-75 opacity-100-hover" id="lightboxNextBtn" style="font-size: 3rem;">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Gelişmiş Slider Yönetici Scripti -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const lightboxModalEl = document.getElementById('imageLightboxModal');
+            const lightboxModal = new bootstrap.Modal(lightboxModalEl);
+            const lightboxImg = document.getElementById('lightboxSourceImage');
+            const prevBtn = document.getElementById('lightboxPrevBtn');
+            const nextBtn = document.getElementById('lightboxNextBtn');
+
+            let currentActiveGallery = []; // O an açık olan günün tüm resimleri
+            let currentImgIndex = 0;       // Büyük ekrandaki resmin sırası
+
+            // Sayfadaki tüm gün modallarını dinle
+            const dayModals = document.querySelectorAll('.modal:not(#imageLightboxModal)');
+            
+            dayModals.forEach(modal => {
+                const galleryImages = modal.querySelectorAll('.gallery-img');
+                
+                galleryImages.forEach((img, index) => {
+                    img.style.cursor = 'zoom-in';
+                    
+                    img.addEventListener('click', function () {
+                        // Tıklanan günün içindeki tüm resimleri diziye aktar
+                        currentActiveGallery = Array.from(galleryImages);
+                        currentImgIndex = index;
+                        
+                        // Büyük resmin kaynağını ayarla ve aç
+                        updateLightboxImage();
+                        lightboxModal.show();
+                    });
+                });
+            });
+
+            // Resmi güncelleyen fonksiyon
+            function updateLightboxImage() {
+                if (currentActiveGallery.length > 0) {
+                    lightboxImg.src = currentActiveGallery[currentImgIndex].src;
+                }
+            }
+
+            // Sonraki resme geçiş fonksiyonu
+            function nextImage() {
+                if (currentActiveGallery.length > 0) {
+                    currentImgIndex = (currentImgIndex + 1) % currentActiveGallery.length; // Sona gelince başa dön
+                    updateLightboxImage();
+                }
+            }
+
+            // Önceki resme geçiş fonksiyonu
+            function prevImage() {
+                if (currentActiveGallery.length > 0) {
+                    currentImgIndex = (currentImgIndex - 1 + currentActiveGallery.length) % currentActiveGallery.length; // Başta ise sona dön
+                    updateLightboxImage();
+                }
+            }
+
+            // Buton Tıklama Olayları
+            nextBtn.addEventListener('click', nextImage);
+            prevBtn.addEventListener('click', prevImage);
+
+            // Klavyedeki Sağ-Sol Ok Tuşları İle Kontrol Desteği
+            document.addEventListener('keydown', function (e) {
+                if (lightboxModalEl.classList.contains('show')) {
+                    if (e.key === 'ArrowRight') {
+                        nextImage();
+                    } else if (e.key === 'ArrowLeft') {
+                        prevImage();
+                    }
+                }
+            });
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
